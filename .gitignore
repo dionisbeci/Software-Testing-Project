@@ -1,0 +1,10 @@
+target/
+bills/
+store_data/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.DS_Store
+*.log
